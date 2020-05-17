@@ -1,6 +1,6 @@
 Google Penalty For Over Optimization – Unnatural Linking Patterns
 
-Ok, well… I guess I have some crow I need to eat. About a week ago I wrote a blog post about how Google would never penalize a site for too manny links.
+Ok, well… I guess I have some crow I need to eat. About a week ago I wrote a https://github.com/bdulmateen/mateen/wiki/HomeEveryone-needs-a-touch-of-crystal-glamour[a blog post about how] Google would never penalize a site for too manny links.
 
 A few days ago, Google deindexed countless websites (mostly blogs) and sent warnings out many others. I believe this is the penalty that Matt Cutts referenced in his part at SXSW in Austin 2012. The offense? “Unnatural Linking Patterns”
 
